@@ -276,7 +276,10 @@
 
   // ── analytics ────────────────────────────────────────────────
   FS.trackCompleteRegistration = function (payload) {
+    // deal_id → GTM builds eventID "CR_<deal_id>" so the browser event dedupes with the server event.
+    // px      → GTM sends to this page's pixel instead of falling back to its default pixel.
     window.conversion = {
+      deal_id: payload.deal_id, px: payload.px,
       email: payload.email, phone: payload.phone, fullname: payload.fullname,
       price: payload.price, course: payload.course, campaign: payload.campaign, mkter: payload.mkter,
       utm_source: payload.utm_source, utm_medium: payload.utm_medium, utm_campaign: payload.utm_campaign, utm_content: payload.utm_content
