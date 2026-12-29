@@ -544,6 +544,7 @@
         // window.conversion (used by GTM + affiliate listener)
         window.conversion = {
             deal_id:      payload.deal_id,
+            px:           payload.px,
             email:        payload.email,
             phone:        payload.phone,
             fullname:     payload.fullname,

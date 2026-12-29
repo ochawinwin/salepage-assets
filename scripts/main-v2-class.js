@@ -277,6 +277,7 @@
   // ── analytics ────────────────────────────────────────────────
   FS.trackCompleteRegistration = function (payload) {
     window.conversion = {
+      deal_id: payload.deal_id, px: payload.px, sku: payload.sku,
       email: payload.email, phone: payload.phone, fullname: payload.fullname,
       price: payload.price, course: payload.course, campaign: payload.campaign, mkter: payload.mkter,
       utm_source: payload.utm_source, utm_medium: payload.utm_medium, utm_campaign: payload.utm_campaign, utm_content: payload.utm_content
